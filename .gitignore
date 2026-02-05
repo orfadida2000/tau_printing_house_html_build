@@ -23,8 +23,6 @@ dist/
 *.pid
 
 # === Editors ===
-# VS Code
-.vscode/
 # JetBrains IDEs (PyCharm, IntelliJ, CLion, etc.)
 .idea/
 # Vim / Neovim
