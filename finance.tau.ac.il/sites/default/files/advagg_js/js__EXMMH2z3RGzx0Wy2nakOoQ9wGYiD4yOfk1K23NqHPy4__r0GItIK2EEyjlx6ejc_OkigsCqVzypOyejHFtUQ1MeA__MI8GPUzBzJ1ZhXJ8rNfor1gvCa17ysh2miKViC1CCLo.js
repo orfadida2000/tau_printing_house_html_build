@@ -1,0 +1,1 @@
+var SkipLinks={bindEvents:function(){var $=jQuery;$('#skiplinks a').each(function(i,el){var focuedElement=$(el).attr('href');if($(focuedElement).length){$(focuedElement).attr('tabindex','0');}else{$(el).remove();}});$('#skiplinks a').on('focus',function(){this.className=this.className;});}};jQuery(document).ready(function($){SkipLinks.bindEvents();});;;/*})'"*/

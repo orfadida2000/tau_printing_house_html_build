@@ -1,0 +1,78 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# === Build / Packaging ===
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# === Logs / Dumps ===
+*.log
+*.out
+*.err
+*.pid
+
+# === Editors ===
+# VS Code
+.vscode/
+# JetBrains IDEs (PyCharm, IntelliJ, CLion, etc.)
+.idea/
+# Vim / Neovim
+*.swp
+*.swo
+.session
+# Emacs
+*~
+# Other editor backups
+*.bak
+
+# === System ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# === OS / Tools ===
+# macOS
+.AppleDouble
+.LSOverride
+# Windows
+$RECYCLE.BIN/
+# Linux
+*.lock
+
+# === Virtual environments / Package managers ===
+# Poetry
+.poetry/
+# Pipenv
+Pipfile.lock
+# Hatch
+.hatch/
+# Conda
+*.conda
+*.yaml
+# Node.js (just in case)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# === Temporary files ===
+tmp/
+temp/
+.cache/
+coverage/
+htmlcov/
+
+# === Jupyter / Notebooks ===
+.ipynb_checkpoints/
+*.nbconvert.ipynb

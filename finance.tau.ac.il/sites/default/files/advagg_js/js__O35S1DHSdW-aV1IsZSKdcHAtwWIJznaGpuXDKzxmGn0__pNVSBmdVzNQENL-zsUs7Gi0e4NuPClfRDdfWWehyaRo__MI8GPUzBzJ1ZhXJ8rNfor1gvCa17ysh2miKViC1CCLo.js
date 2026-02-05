@@ -1,0 +1,1 @@
+(function($){Drupal.behaviors.faculty_cookie={attach:function(context,settings){if(settings.faculty_general.current_group){$.cookie('current_group',settings.faculty_general.current_group,{path:'/',});}}};})(jQuery);;;/*})'"*/
